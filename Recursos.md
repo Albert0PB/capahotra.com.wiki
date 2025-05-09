@@ -1,6 +1,4 @@
-# Recursos
-
-## Recursos hardware
+# Recursos hardware
 
 Para el desarrollo de la aplicación sólo ha sido necesario un portátil de gama media con las siguientes características:
 
@@ -10,7 +8,7 @@ Para el desarrollo de la aplicación sólo ha sido necesario un portátil de gam
 * RAM: 8 GB
 * Almacenamiento: 500 GB
 
-## Recursos software
+# Recursos software
 
 Software base de la computadora de desarrollo:
 
@@ -22,10 +20,10 @@ Herramientas software utilizadas en el desarrollo:
 
 * Entorno de desarrollo: Visual Studio Code
 
-## Personal
+# Personal
 
 El proyecto ha sido desarrollado exclusivamente por Alberto Pérez Bernabeu.
 
-## Presupuesto
+# Presupuesto
 
 Incluyendo todas las fuentes de financiación del proyecto previstas, el presupuesto asciende a un total de 0.00 €.
