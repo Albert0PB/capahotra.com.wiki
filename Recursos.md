@@ -21,3 +21,11 @@ Software base de la computadora de desarrollo:
 Herramientas software utilizadas en el desarrollo:
 
 * Entorno de desarrollo: Visual Studio Code
+
+## Personal
+
+El proyecto ha sido desarrollado exclusivamente por Alberto Pérez Bernabeu.
+
+## Presupuesto
+
+Incluyendo todas las fuentes de financiación del proyecto previstas, el presupuesto asciende a un total de 0.00 €.
