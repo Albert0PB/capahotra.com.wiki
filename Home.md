@@ -12,30 +12,33 @@
 
 2. Objetivos y requisitos del proyecto
 
-3. Estudio previo
+3. Plan de trabajo
 
-4. Plan de trabajo
+4. Diseño
 
-5. Diseño
+  * Diseño funcional
+  * Diseño de datos
+  * Diseño de comportamiento
 
-  * Diseño general
-  * Diseño detallado
+5. Desarrollo
 
-6. Implantación
+6. Pruebas
 
-7. Recursos
+7. Implantación
 
-  * Recursos hardware
-  * Recursos software
+8. Recursos
+
+  * Herramientas hardware
+  * Herramientas software
   * Personal
   * Presupuesto
 
-8. Conclusiones
+9. Conclusiones
 
   * Grado de consecución de objetivos
   * Problemas encontrados
   * Futuras mejoras
 
-9. Referencias / bibliografía
+10. Referencias / bibliografía
 
-10. Anexos
+11. Anexos
